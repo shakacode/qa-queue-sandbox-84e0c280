@@ -1,0 +1,9 @@
+version: 1
+base_branch: test-policy
+review:
+  required: none
+checkpoint:
+  enabled: false
+merge:
+  preference: ask
+  required_checks: [sandbox-check]
