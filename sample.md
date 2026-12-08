@@ -27,3 +27,5 @@ Synthetic QA intake and handoff.
 Final synthetic revision.
 
 Synthetic QA intake on the refreshed candidate.
+
+Final synthetic revision.
