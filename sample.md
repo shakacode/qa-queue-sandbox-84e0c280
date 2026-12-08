@@ -21,3 +21,5 @@ Final synthetic revision.
 Synthetic QA integration candidate.
 
 Final synthetic revision.
+
+Synthetic QA intake and handoff.
