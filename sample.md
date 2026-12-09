@@ -41,3 +41,5 @@ Final synthetic revision.
 Synthetic QA intake on the refreshed candidate.
 
 Final synthetic revision.
+
+Synthetic QA intake on the refreshed candidate.
